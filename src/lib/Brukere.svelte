@@ -4,6 +4,7 @@
 	import Ldir from "./icons/Ldir.svelte";
 	import Atil from "./icons/Atil.svelte";
 	import KSDigitalLogo from "./icons/KSDigitalLogo.svelte";
+	import NovariLogo from "./icons/NovariLogo.svelte";
 </script>
 
 <div class="section">
@@ -14,6 +15,7 @@
 		<Ldir />
 		<Atil />
 		<KSDigitalLogo />
+		<NovariLogo />
 	</div>
 	<div class="text">
 		<a class="mail" href="mailto:nais@nav.no">Snakk med oss</a>
