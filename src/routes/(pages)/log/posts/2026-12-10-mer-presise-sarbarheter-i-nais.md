@@ -1,10 +1,12 @@
 ---
-title: "Mer presise sårbarheter i Nais"
+title: "Mer presise sårbarheter i Nais 🔍"
 date: 2026-12-10T10:00:00+01:00
 author: Youssef Bel Mekki
 tags: [security, vulnerabilities, console, cli]
 layout: log
 ---
+
+## Hva vi har endret 🎄
 
 Console og Nais CLI viser nå sårbarheter fra **Trivy** i stedet for **Dependency-Track**.
 
@@ -12,7 +14,7 @@ Dependency-Track samlet funn fra flere databaser og viste alt som minst én av d
 
 Debian, Alpine og andre retter ofte sikkerhetsfeil i sin egen versjon av en pakke _uten å endre versjonsnummeret_. Trivy vet om slike rettinger, og om sårbarheter leverandøren har vurdert som ikke relevante for sin versjon.
 
-## Hva betyr dette for deg?
+## Hva betyr dette for deg? 💡
 
 - **Færre funn** for feil leverandøren allerede har rettet.
 - Du ser **hvor sannsynlig** det er at en sårbarhet blir utnyttet, og **om den allerede blir det**.
@@ -22,10 +24,10 @@ Debian, Alpine og andre retter ofte sikkerhetsfeil i sin egen versjon av en pakk
 
 Vil du følge utviklingen over tid eller sette opp varsler, kan du bruke metrikkene `nais_workload_vulnerabilities` og `nais_workload_vulnerabilities_kev` i for eksempel Grafana.
 
-## Har du varsler på sårbarheter?
+## Har du varsler på sårbarheter? 🚨
 
 Metrikkene har fått nye labeler, og _varsler som bruker de gamle, slår ikke lenger ut_. Se [veiledningen for sårbarhetsvarsler](https://docs.nais.io/services/vulnerabilities/how-to/alert-on-vulnerabilities/) for hvordan du oppdaterer dem.
 
-## La kodeassistenten rydde for deg
+## La kodeassistenten rydde for deg 🤖
 
 Med MCP-serveren i Nais CLI kan du åpne repoet ditt og be kodeassistenten om å _«fikse sårbarhetene i denne appen»_. Assistenten henter funnene for det som faktisk kjører, oppdaterer avhengighetene og kjører testene. _Du ser over endringene og deployer selv._ Etterpå kan assistenten sjekke at det nye imaget er skannet, og hvilke funn som gjenstår.
