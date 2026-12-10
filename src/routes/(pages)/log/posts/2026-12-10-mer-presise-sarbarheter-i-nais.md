@@ -30,4 +30,4 @@ Metrikkene har fått nye labeler, og _varsler som bruker de gamle, slår ikke le
 
 ## La kodeassistenten rydde for deg 🤖
 
-Med MCP-serveren i Nais CLI kan du åpne repoet ditt og be kodeassistenten om å _«fikse sårbarhetene i denne appen»_. Assistenten henter funnene for det som faktisk kjører, oppdaterer avhengighetene og kjører testene. _Du ser over endringene og deployer selv._ Etterpå kan assistenten sjekke at det nye imaget er skannet, og hvilke funn som gjenstår.
+**Start kodeassistenten din i repoet til appen** du vil rydde i, og koble den til _MCP-serveren i Nais CLI_. Be den så om å _«fikse sårbarhetene i denne appen»_. Assistenten henter funnene for det som faktisk kjører, oppdaterer avhengighetene og kjører testene. _Du ser over endringene og deployer selv._ Etterpå kan assistenten sjekke at det nye imaget er skannet, og hvilke funn som gjenstår.
