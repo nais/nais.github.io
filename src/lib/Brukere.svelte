@@ -18,7 +18,7 @@
 		<NovariLogo />
 	</div>
 	<div class="text">
-		<a class="mail" href="mailto:nais@nav.no">Snakk med oss</a>
+		<a class="mail" href="mailto:hei@nais.io">Snakk med oss</a>
 		om Nais kan passe hos dere
 	</div>
 	<div class="uu">
